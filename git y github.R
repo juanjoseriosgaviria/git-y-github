@@ -21,3 +21,35 @@ use_git()
 
 
 # git up seleccionar el archivo (); cambia el status
+
+
+# crear una variable
+
+a <- 1+3;a
+
+
+# otra variale
+
+b <- a+2
+
+
+# iniciar sesión en github
+
+create_github_token()
+
+
+# instalar el paquete gitcreds
+
+install.packages("gitcreds")
+
+# cargar el paquete
+
+library(gitcreds) 
+
+created_github_to
+
+
+gitcreds_set()
+
+
+use_github()
