@@ -51,5 +51,5 @@ created_github_to
 
 gitcreds_set()
 
-
+library(usethis)
 use_github()
