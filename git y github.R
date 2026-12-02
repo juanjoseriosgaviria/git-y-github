@@ -55,3 +55,6 @@ library(usethis)
 use_github() # para conectar con github
 
 #hola mundo
+
+
+# juan jose
