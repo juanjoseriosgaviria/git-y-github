@@ -52,4 +52,6 @@ created_github_to
 gitcreds_set()
 
 library(usethis)
-use_github()
+use_github() # para conectar con github
+
+#hola mundo
